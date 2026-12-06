@@ -1,0 +1,17 @@
+{
+  "name": "monolith-os",
+  "version": "2.0.0",
+  "description": "MONOLITH Personal OS: SSC 2027 NOVA Study Command Center, JARVIS AI Assistant, Monzo Money & Business Accounting, Habits, Encrypted Vault, Cross-Device Sync & Push Notifications.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "python tests/run_tests.py"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "web-push": "^3.6.7"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

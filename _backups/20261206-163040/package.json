@@ -1,0 +1,16 @@
+{
+  "name": "monolith-ios",
+  "version": "1.0.0",
+  "description": "MONOLITH personal life OS + Monzo-style money & business app with real iPhone VAPID Web Push notifications.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "web-push": "^3.6.7"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "name": "MONOLITH — Personal Operating System",
+  "short_name": "MONOLITH",
+  "description": "Futuristic Personal OS: SSC 2027 Study Command Center, JARVIS AI, Monzo Finance, Business Accounting, Habits & Push Reminders.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#07090F",
+  "theme_color": "#07090F",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

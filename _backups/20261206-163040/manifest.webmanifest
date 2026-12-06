@@ -1,0 +1,25 @@
+{
+  "name": "MONOLITH",
+  "short_name": "MONOLITH",
+  "description": "Personal Life OS, Monzo-style Money & Business Ledger, Habits, Study, and Reminders",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#000000",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='42' fill='%231C1C1E'/%3E%3Cpath d='M42 142V50h22l32 43 32-43h22v92h-24V88l-30 39-30-39v54z' fill='%23FFFFFF'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 512 512'%3E%3Crect width='512' height='512' rx='112' fill='%231C1C1E'/%3E%3Cpath d='M112 378V134h58l86 114 86-114h58v244h-64V234l-80 104-80-104v144z' fill='%23FFFFFF'/%3E%3C/svg%3E",
+      "sizes": "512x512",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
